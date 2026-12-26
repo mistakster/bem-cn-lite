@@ -5,7 +5,7 @@
   "main": "lib/index.js",
   "scripts": {
     "build": "tsc",
-    "clean": "rm -rf build",
+    "clean": "rm -rf lib",
     "test": "tsc && node --test tests/*-spec.js && sh tests/types/check.sh",
     "prepare": "npm run build"
   },
