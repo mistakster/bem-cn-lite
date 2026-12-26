@@ -60,4 +60,7 @@ bemClassNameLite.reset = function () {
   block = bemClassNameSetup();
 };
 
-export default bemClassNameLite;
+// lets both `require('bem-cn-lite')` and `require('bem-cn-lite').default` work
+bemClassNameLite.default = bemClassNameLite;
+
+export = bemClassNameLite;

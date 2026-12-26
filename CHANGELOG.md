@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.1.1
+
+- Fixed `import block from 'bem-cn-lite'` in ES module projects, where it returned an object instead of a function
+
 ## 4.1.0
 
 - Added support of the multiple mixins
