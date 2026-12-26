@@ -1,6 +1,6 @@
 # bem-cn-lite
 
-[![Build Status](https://travis-ci.org/mistakster/bem-cn-lite.svg?branch=master)](https://travis-ci.org/mistakster/bem-cn-lite)
+[![Tests](https://github.com/mistakster/bem-cn-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/mistakster/bem-cn-lite/actions/workflows/tests.yml)
 
 Lite version of the friendly BEM-style class name generator, which is great for React
 
