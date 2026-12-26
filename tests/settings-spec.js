@@ -1,6 +1,7 @@
 "use strict";
 
-require('should');
+const assert = require('node:assert/strict');
+const { describe, it } = require('node:test');
 
 const generator = require('../lib').default;
 
@@ -17,21 +18,21 @@ describe('config', function () {
 
     const b = generator('block');
 
-    b().should.equal('ns-block');
+    assert.equal(b(), 'ns-block');
 
-    b({ mod: 'value' }).should.equal('ns-block ns-block--mod-value');
+    assert.equal(b({ mod: 'value' }), 'ns-block ns-block--mod-value');
 
-    b({ mod: true }).should.equal('ns-block ns-block--mod');
+    assert.equal(b({ mod: true }), 'ns-block ns-block--mod');
 
-    b(null, 'mix').should.equal('ns-block mix');
+    assert.equal(b(null, 'mix'), 'ns-block mix');
 
-    b('element').should.equal('ns-block~~element');
+    assert.equal(b('element'), 'ns-block~~element');
 
-    b('element', { mod: 'value' }).should.equal('ns-block~~element ns-block~~element--mod-value');
+    assert.equal(b('element', { mod: 'value' }), 'ns-block~~element ns-block~~element--mod-value');
 
-    b('element', { mod: true }).should.equal('ns-block~~element ns-block~~element--mod');
+    assert.equal(b('element', { mod: true }), 'ns-block~~element ns-block~~element--mod');
 
-    b('element', 'mix').should.equal('ns-block~~element mix');
+    assert.equal(b('element', 'mix'), 'ns-block~~element mix');
 
     generator.reset();
   });
@@ -43,20 +44,20 @@ describe('config', function () {
 
     const b = generator('block');
 
-    b().should.equal('block');
+    assert.equal(b(), 'block');
 
-    b({ mod: 'value' }).should.equal('block block_mod_value');
+    assert.equal(b({ mod: 'value' }), 'block block_mod_value');
 
-    b({ mod: true }).should.equal('block block_mod');
+    assert.equal(b({ mod: true }), 'block block_mod');
 
-    b(null, 'mix').should.equal('block mix');
+    assert.equal(b(null, 'mix'), 'block mix');
 
-    b('element').should.equal('block__element');
+    assert.equal(b('element'), 'block__element');
 
-    b('element', { mod: 'value' }).should.equal('block__element block__element_mod_value');
+    assert.equal(b('element', { mod: 'value' }), 'block__element block__element_mod_value');
 
-    b('element', { mod: true }).should.equal('block__element block__element_mod');
+    assert.equal(b('element', { mod: true }), 'block__element block__element_mod');
 
-    b('element', 'mix').should.equal('block__element mix');
+    assert.equal(b('element', 'mix'), 'block__element mix');
   });
 });

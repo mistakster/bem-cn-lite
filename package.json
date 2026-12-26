@@ -6,8 +6,8 @@
   "scripts": {
     "build": "tsc",
     "clean": "rm -rf build",
-    "prepublish": "npm run build",
-    "test": "tsc && mocha tests/*-spec.js"
+    "test": "tsc && node --test tests/*-spec.js",
+    "prepare": "npm run build"
   },
   "author": {
     "name": "Vladimir Kuznetsov",
@@ -42,8 +42,6 @@
     "bem-cn": "^3.0.1"
   },
   "devDependencies": {
-    "mocha": "^9.2.0",
-    "should": "^13.2.3",
-    "typescript": "^4.5.5"
+    "typescript": "~5.9.3"
   }
 }
