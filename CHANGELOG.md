@@ -1,6 +1,6 @@
 # Changelog
 
-## 4.1.1
+## 4.1.2
 
 - Fixed `import block from 'bem-cn-lite'` in ES module projects, where it returned an object instead of a function
 
